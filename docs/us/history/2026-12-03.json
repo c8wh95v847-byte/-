@@ -1,7 +1,7 @@
 {
  "market": "US",
  "as_of": "2026-12-03",
- "generated_at": "2026-12-03T21:44:12+00:00",
+ "generated_at": "2026-12-04T11:08:50+00:00",
  "providers": {
   "price": "yfinance",
   "fundamentals": "yfinance"
@@ -39,7 +39,7 @@
      "key": "volume_surge",
      "label": "出来高急増",
      "passed": true,
-     "value": "1.75倍（20日平均比）",
+     "value": "1.76倍（20日平均比）",
      "threshold": "≥ 1.5倍"
     },
     {
@@ -90,7 +90,7 @@
      "key": "volume_surge",
      "label": "出来高急増",
      "passed": true,
-     "value": "1.71倍（20日平均比）",
+     "value": "1.73倍（20日平均比）",
      "threshold": "≥ 1.5倍"
     },
     {
@@ -314,6 +314,57 @@
    ]
   },
   {
+   "code": "PG",
+   "name": "Procter & Gamble",
+   "close": 175.15,
+   "passed": 5,
+   "total": 6,
+   "checks": [
+    {
+     "key": "trend",
+     "label": "25/75日線の上で順行",
+     "passed": true,
+     "value": "終値 175.1 / 25日 169.0 / 75日 155.3",
+     "threshold": "終値 > 25日線 > 75日線"
+    },
+    {
+     "key": "ma_slope",
+     "label": "25日線が上向き",
+     "passed": true,
+     "value": "5日前比 1.55%",
+     "threshold": "> 0%"
+    },
+    {
+     "key": "deviation",
+     "label": "25日線乖離が過熱でない",
+     "passed": true,
+     "value": "3.6%",
+     "threshold": "≤ 10%"
+    },
+    {
+     "key": "volume_surge",
+     "label": "出来高急増",
+     "passed": false,
+     "value": "1.12倍（20日平均比）",
+     "threshold": "≥ 1.5倍"
+    },
+    {
+     "key": "rsi",
+     "label": "RSI(14)",
+     "passed": true,
+     "value": "68.7",
+     "threshold": "50〜72"
+    },
+    {
+     "key": "breakout",
+     "label": "直近20日高値ブレイク",
+     "passed": true,
+     "value": "終値 175.1 / 高値 174.6",
+     "threshold": "終値 > 前日までの20日高値"
+    }
+   ]
+  },
+  {
    "code": "NDSN",
    "name": "Nordson Corporation",
    "close": 338.59,
@@ -345,7 +396,7 @@
      "key": "volume_surge",
      "label": "出来高急増",
      "passed": false,
-     "value": "1.03倍（20日平均比）",
+     "value": "1.10倍（20日平均比）",
      "threshold": "≥ 1.5倍"
     },
     {
@@ -416,57 +467,6 @@
    ]
   },
   {
-   "code": "PG",
-   "name": "Procter & Gamble",
-   "close": 175.15,
-   "passed": 5,
-   "total": 6,
-   "checks": [
-    {
-     "key": "trend",
-     "label": "25/75日線の上で順行",
-     "passed": true,
-     "value": "終値 175.1 / 25日 169.0 / 75日 155.3",
-     "threshold": "終値 > 25日線 > 75日線"
-    },
-    {
-     "key": "ma_slope",
-     "label": "25日線が上向き",
-     "passed": true,
-     "value": "5日前比 1.55%",
-     "threshold": "> 0%"
-    },
-    {
-     "key": "deviation",
-     "label": "25日線乖離が過熱でない",
-     "passed": true,
-     "value": "3.6%",
-     "threshold": "≤ 10%"
-    },
-    {
-     "key": "volume_surge",
-     "label": "出来高急増",
-     "passed": false,
-     "value": "0.96倍（20日平均比）",
-     "threshold": "≥ 1.5倍"
-    },
-    {
-     "key": "rsi",
-     "label": "RSI(14)",
-     "passed": true,
-     "value": "68.7",
-     "threshold": "50〜72"
-    },
-    {
-     "key": "breakout",
-     "label": "直近20日高値ブレイク",
-     "passed": true,
-     "value": "終値 175.1 / 高値 174.6",
-     "threshold": "終値 > 前日までの20日高値"
-    }
-   ]
-  },
-  {
    "code": "RTX",
    "name": "RTX Corporation",
    "close": 205.49,
@@ -518,6 +518,57 @@
    ]
   },
   {
+   "code": "DD",
+   "name": "DuPont",
+   "close": 160.27,
+   "passed": 5,
+   "total": 6,
+   "checks": [
+    {
+     "key": "trend",
+     "label": "25/75日線の上で順行",
+     "passed": true,
+     "value": "終値 160.3 / 25日 150.8 / 75日 138.0",
+     "threshold": "終値 > 25日線 > 75日線"
+    },
+    {
+     "key": "ma_slope",
+     "label": "25日線が上向き",
+     "passed": true,
+     "value": "5日前比 2.84%",
+     "threshold": "> 0%"
+    },
+    {
+     "key": "deviation",
+     "label": "25日線乖離が過熱でない",
+     "passed": true,
+     "value": "6.3%",
+     "threshold": "≤ 10%"
+    },
+    {
+     "key": "volume_surge",
+     "label": "出来高急増",
+     "passed": false,
+     "value": "0.80倍（20日平均比）",
+     "threshold": "≥ 1.5倍"
+    },
+    {
+     "key": "rsi",
+     "label": "RSI(14)",
+     "passed": true,
+     "value": "67.3",
+     "threshold": "50〜72"
+    },
+    {
+     "key": "breakout",
+     "label": "直近20日高値ブレイク",
+     "passed": true,
+     "value": "終値 160.3 / 高値 158.9",
+     "threshold": "終値 > 前日までの20日高値"
+    }
+   ]
+  },
+  {
    "code": "EIX",
    "name": "Edison International",
    "close": 64.2,
@@ -549,7 +600,7 @@
      "key": "volume_surge",
      "label": "出来高急増",
      "passed": false,
-     "value": "0.74倍（20日平均比）",
+     "value": "0.75倍（20日平均比）",
      "threshold": "≥ 1.5倍"
     },
     {
@@ -615,57 +666,6 @@
      "label": "直近20日高値ブレイク",
      "passed": true,
      "value": "終値 155.3 / 高値 154.1",
-     "threshold": "終値 > 前日までの20日高値"
-    }
-   ]
-  },
-  {
-   "code": "DD",
-   "name": "DuPont",
-   "close": 160.27,
-   "passed": 5,
-   "total": 6,
-   "checks": [
-    {
-     "key": "trend",
-     "label": "25/75日線の上で順行",
-     "passed": true,
-     "value": "終値 160.3 / 25日 150.8 / 75日 138.0",
-     "threshold": "終値 > 25日線 > 75日線"
-    },
-    {
-     "key": "ma_slope",
-     "label": "25日線が上向き",
-     "passed": true,
-     "value": "5日前比 2.84%",
-     "threshold": "> 0%"
-    },
-    {
-     "key": "deviation",
-     "label": "25日線乖離が過熱でない",
-     "passed": true,
-     "value": "6.3%",
-     "threshold": "≤ 10%"
-    },
-    {
-     "key": "volume_surge",
-     "label": "出来高急増",
-     "passed": false,
-     "value": "0.58倍（20日平均比）",
-     "threshold": "≥ 1.5倍"
-    },
-    {
-     "key": "rsi",
-     "label": "RSI(14)",
-     "passed": true,
-     "value": "67.3",
-     "threshold": "50〜72"
-    },
-    {
-     "key": "breakout",
-     "label": "直近20日高値ブレイク",
-     "passed": true,
-     "value": "終値 160.3 / 高値 158.9",
      "threshold": "終値 > 前日までの20日高値"
     }
    ]
@@ -753,7 +753,7 @@
      "key": "volume_surge",
      "label": "出来高急増",
      "passed": true,
-     "value": "3.04倍（20日平均比）",
+     "value": "3.09倍（20日平均比）",
      "threshold": "≥ 1.5倍"
     },
     {
@@ -855,7 +855,7 @@
      "key": "volume_surge",
      "label": "出来高急増",
      "passed": false,
-     "value": "1.24倍（20日平均比）",
+     "value": "1.27倍（20日平均比）",
      "threshold": "≥ 1.5倍"
     },
     {
@@ -870,6 +870,159 @@
      "label": "直近20日高値ブレイク",
      "passed": false,
      "value": "終値 113.5 / 高値 115.5",
+     "threshold": "終値 > 前日までの20日高値"
+    }
+   ]
+  },
+  {
+   "code": "ALLE",
+   "name": "Allegion",
+   "close": 192.74,
+   "passed": 4,
+   "total": 6,
+   "checks": [
+    {
+     "key": "trend",
+     "label": "25/75日線の上で順行",
+     "passed": true,
+     "value": "終値 192.7 / 25日 189.5 / 75日 168.0",
+     "threshold": "終値 > 25日線 > 75日線"
+    },
+    {
+     "key": "ma_slope",
+     "label": "25日線が上向き",
+     "passed": true,
+     "value": "5日前比 1.34%",
+     "threshold": "> 0%"
+    },
+    {
+     "key": "deviation",
+     "label": "25日線乖離が過熱でない",
+     "passed": true,
+     "value": "1.7%",
+     "threshold": "≤ 10%"
+    },
+    {
+     "key": "volume_surge",
+     "label": "出来高急増",
+     "passed": false,
+     "value": "1.26倍（20日平均比）",
+     "threshold": "≥ 1.5倍"
+    },
+    {
+     "key": "rsi",
+     "label": "RSI(14)",
+     "passed": true,
+     "value": "63.4",
+     "threshold": "50〜72"
+    },
+    {
+     "key": "breakout",
+     "label": "直近20日高値ブレイク",
+     "passed": false,
+     "value": "終値 192.7 / 高値 195.4",
+     "threshold": "終値 > 前日までの20日高値"
+    }
+   ]
+  },
+  {
+   "code": "TRV",
+   "name": "Travelers Companies (The)",
+   "close": 402.18,
+   "passed": 4,
+   "total": 6,
+   "checks": [
+    {
+     "key": "trend",
+     "label": "25/75日線の上で順行",
+     "passed": true,
+     "value": "終値 402.2 / 25日 399.9 / 75日 381.9",
+     "threshold": "終値 > 25日線 > 75日線"
+    },
+    {
+     "key": "ma_slope",
+     "label": "25日線が上向き",
+     "passed": true,
+     "value": "5日前比 0.26%",
+     "threshold": "> 0%"
+    },
+    {
+     "key": "deviation",
+     "label": "25日線乖離が過熱でない",
+     "passed": true,
+     "value": "0.6%",
+     "threshold": "≤ 10%"
+    },
+    {
+     "key": "volume_surge",
+     "label": "出来高急増",
+     "passed": false,
+     "value": "1.25倍（20日平均比）",
+     "threshold": "≥ 1.5倍"
+    },
+    {
+     "key": "rsi",
+     "label": "RSI(14)",
+     "passed": true,
+     "value": "54.2",
+     "threshold": "50〜72"
+    },
+    {
+     "key": "breakout",
+     "label": "直近20日高値ブレイク",
+     "passed": false,
+     "value": "終値 402.2 / 高値 418.0",
+     "threshold": "終値 > 前日までの20日高値"
+    }
+   ]
+  },
+  {
+   "code": "PEG",
+   "name": "Public Service Enterprise Group",
+   "close": 76.8,
+   "passed": 4,
+   "total": 6,
+   "checks": [
+    {
+     "key": "trend",
+     "label": "25/75日線の上で順行",
+     "passed": true,
+     "value": "終値 76.8 / 25日 74.6 / 75日 72.2",
+     "threshold": "終値 > 25日線 > 75日線"
+    },
+    {
+     "key": "ma_slope",
+     "label": "25日線が上向き",
+     "passed": true,
+     "value": "5日前比 0.89%",
+     "threshold": "> 0%"
+    },
+    {
+     "key": "deviation",
+     "label": "25日線乖離が過熱でない",
+     "passed": true,
+     "value": "2.9%",
+     "threshold": "≤ 10%"
+    },
+    {
+     "key": "volume_surge",
+     "label": "出来高急増",
+     "passed": false,
+     "value": "1.24倍（20日平均比）",
+     "threshold": "≥ 1.5倍"
+    },
+    {
+     "key": "rsi",
+     "label": "RSI(14)",
+     "passed": true,
+     "value": "65.7",
+     "threshold": "50〜72"
+    },
+    {
+     "key": "breakout",
+     "label": "直近20日高値ブレイク",
+     "passed": false,
+     "value": "終値 76.8 / 高値 76.9",
      "threshold": "終値 > 前日までの20日高値"
     }
    ]
@@ -906,7 +1059,7 @@
      "key": "volume_surge",
      "label": "出来高急増",
      "passed": false,
-     "value": "1.18倍（20日平均比）",
+     "value": "1.22倍（20日平均比）",
      "threshold": "≥ 1.5倍"
     },
     {
@@ -921,6 +1074,57 @@
      "label": "直近20日高値ブレイク",
      "passed": false,
      "value": "終値 561.1 / 高値 570.7",
+     "threshold": "終値 > 前日までの20日高値"
+    }
+   ]
+  },
+  {
+   "code": "GE",
+   "name": "GE Aerospace",
+   "close": 339.54,
+   "passed": 4,
+   "total": 6,
+   "checks": [
+    {
+     "key": "trend",
+     "label": "25/75日線の上で順行",
+     "passed": true,
+     "value": "終値 339.5 / 25日 325.3 / 75日 320.9",
+     "threshold": "終値 > 25日線 > 75日線"
+    },
+    {
+     "key": "ma_slope",
+     "label": "25日線が上向き",
+     "passed": true,
+     "value": "5日前比 2.57%",
+     "threshold": "> 0%"
+    },
+    {
+     "key": "deviation",
+     "label": "25日線乖離が過熱でない",
+     "passed": true,
+     "value": "4.4%",
+     "threshold": "≤ 10%"
+    },
+    {
+     "key": "volume_surge",
+     "label": "出来高急増",
+     "passed": false,
+     "value": "1.22倍（20日平均比）",
+     "threshold": "≥ 1.5倍"
+    },
+    {
+     "key": "rsi",
+     "label": "RSI(14)",
+     "passed": true,
+     "value": "60.8",
+     "threshold": "50〜72"
+    },
+    {
+     "key": "breakout",
+     "label": "直近20日高値ブレイク",
+     "passed": false,
+     "value": "終値 339.5 / 高値 343.6",
      "threshold": "終値 > 前日までの20日高値"
     }
    ]
@@ -977,9 +1181,9 @@
    ]
   },
   {
-   "code": "ALLE",
-   "name": "Allegion",
-   "close": 192.74,
+   "code": "LDOS",
+   "name": "Leidos",
+   "close": 140.83,
    "passed": 4,
    "total": 6,
    "checks": [
@@ -987,42 +1191,42 @@
      "key": "trend",
      "label": "25/75日線の上で順行",
      "passed": true,
-     "value": "終値 192.7 / 25日 189.5 / 75日 168.0",
+     "value": "終値 140.8 / 25日 132.6 / 75日 130.3",
      "threshold": "終値 > 25日線 > 75日線"
     },
     {
      "key": "ma_slope",
      "label": "25日線が上向き",
-     "passed": true,
-     "value": "5日前比 1.34%",
+     "passed": false,
+     "value": "5日前比 -0.74%",
      "threshold": "> 0%"
     },
     {
      "key": "deviation",
      "label": "25日線乖離が過熱でない",
      "passed": true,
-     "value": "1.7%",
+     "value": "6.2%",
      "threshold": "≤ 10%"
     },
     {
      "key": "volume_surge",
      "label": "出来高急増",
      "passed": false,
-     "value": "1.16倍（20日平均比）",
+     "value": "1.15倍（20日平均比）",
      "threshold": "≥ 1.5倍"
     },
     {
      "key": "rsi",
      "label": "RSI(14)",
      "passed": true,
-     "value": "63.4",
+     "value": "65.2",
      "threshold": "50〜72"
     },
     {
      "key": "breakout",
      "label": "直近20日高値ブレイク",
-     "passed": false,
-     "value": "終値 192.7 / 高値 195.4",
+     "passed": true,
+     "value": "終値 140.8 / 高値 139.5",
      "threshold": "終値 > 前日までの20日高値"
     }
    ]
@@ -1079,57 +1283,6 @@
    ]
   },
   {
-   "code": "LDOS",
-   "name": "Leidos",
-   "close": 140.83,
-   "passed": 4,
-   "total": 6,
-   "checks": [
-    {
-     "key": "trend",
-     "label": "25/75日線の上で順行",
-     "passed": true,
-     "value": "終値 140.8 / 25日 132.6 / 75日 130.3",
-     "threshold": "終値 > 25日線 > 75日線"
-    },
-    {
-     "key": "ma_slope",
-     "label": "25日線が上向き",
-     "passed": false,
-     "value": "5日前比 -0.74%",
-     "threshold": "> 0%"
-    },
-    {
-     "key": "deviation",
-     "label": "25日線乖離が過熱でない",
-     "passed": true,
-     "value": "6.2%",
-     "threshold": "≤ 10%"
-    },
-    {
-     "key": "volume_surge",
-     "label": "出来高急増",
-     "passed": false,
-     "value": "1.14倍（20日平均比）",
-     "threshold": "≥ 1.5倍"
-    },
-    {
-     "key": "rsi",
-     "label": "RSI(14)",
-     "passed": true,
-     "value": "65.2",
-     "threshold": "50〜72"
-    },
-    {
-     "key": "breakout",
-     "label": "直近20日高値ブレイク",
-     "passed": true,
-     "value": "終値 140.8 / 高値 139.5",
-     "threshold": "終値 > 前日までの20日高値"
-    }
-   ]
-  },
-  {
    "code": "MSCI",
    "name": "MSCI",
    "close": 656.21,
@@ -1181,6 +1334,159 @@
    ]
   },
   {
+   "code": "HON",
+   "name": "Honeywell Technologies",
+   "close": 237.32,
+   "passed": 4,
+   "total": 6,
+   "checks": [
+    {
+     "key": "trend",
+     "label": "25/75日線の上で順行",
+     "passed": true,
+     "value": "終値 237.3 / 25日 224.1 / 75日 215.3",
+     "threshold": "終値 > 25日線 > 75日線"
+    },
+    {
+     "key": "ma_slope",
+     "label": "25日線が上向き",
+     "passed": true,
+     "value": "5日前比 1.28%",
+     "threshold": "> 0%"
+    },
+    {
+     "key": "deviation",
+     "label": "25日線乖離が過熱でない",
+     "passed": true,
+     "value": "5.9%",
+     "threshold": "≤ 10%"
+    },
+    {
+     "key": "volume_surge",
+     "label": "出来高急増",
+     "passed": false,
+     "value": "1.12倍（20日平均比）",
+     "threshold": "≥ 1.5倍"
+    },
+    {
+     "key": "rsi",
+     "label": "RSI(14)",
+     "passed": true,
+     "value": "66.4",
+     "threshold": "50〜72"
+    },
+    {
+     "key": "breakout",
+     "label": "直近20日高値ブレイク",
+     "passed": false,
+     "value": "終値 237.3 / 高値 237.5",
+     "threshold": "終値 > 前日までの20日高値"
+    }
+   ]
+  },
+  {
+   "code": "LMT",
+   "name": "Lockheed Martin",
+   "close": 618.28,
+   "passed": 4,
+   "total": 6,
+   "checks": [
+    {
+     "key": "trend",
+     "label": "25/75日線の上で順行",
+     "passed": true,
+     "value": "終値 618.3 / 25日 596.6 / 75日 557.4",
+     "threshold": "終値 > 25日線 > 75日線"
+    },
+    {
+     "key": "ma_slope",
+     "label": "25日線が上向き",
+     "passed": false,
+     "value": "5日前比 -0.20%",
+     "threshold": "> 0%"
+    },
+    {
+     "key": "deviation",
+     "label": "25日線乖離が過熱でない",
+     "passed": true,
+     "value": "3.6%",
+     "threshold": "≤ 10%"
+    },
+    {
+     "key": "volume_surge",
+     "label": "出来高急増",
+     "passed": false,
+     "value": "1.10倍（20日平均比）",
+     "threshold": "≥ 1.5倍"
+    },
+    {
+     "key": "rsi",
+     "label": "RSI(14)",
+     "passed": true,
+     "value": "61.6",
+     "threshold": "50〜72"
+    },
+    {
+     "key": "breakout",
+     "label": "直近20日高値ブレイク",
+     "passed": true,
+     "value": "終値 618.3 / 高値 616.7",
+     "threshold": "終値 > 前日までの20日高値"
+    }
+   ]
+  },
+  {
+   "code": "KHC",
+   "name": "Kraft Heinz",
+   "close": 25.45,
+   "passed": 4,
+   "total": 6,
+   "checks": [
+    {
+     "key": "trend",
+     "label": "25/75日線の上で順行",
+     "passed": true,
+     "value": "終値 25.5 / 25日 25.1 / 75日 24.4",
+     "threshold": "終値 > 25日線 > 75日線"
+    },
+    {
+     "key": "ma_slope",
+     "label": "25日線が上向き",
+     "passed": true,
+     "value": "5日前比 0.82%",
+     "threshold": "> 0%"
+    },
+    {
+     "key": "deviation",
+     "label": "25日線乖離が過熱でない",
+     "passed": true,
+     "value": "1.6%",
+     "threshold": "≤ 10%"
+    },
+    {
+     "key": "volume_surge",
+     "label": "出来高急増",
+     "passed": false,
+     "value": "1.10倍（20日平均比）",
+     "threshold": "≥ 1.5倍"
+    },
+    {
+     "key": "rsi",
+     "label": "RSI(14)",
+     "passed": true,
+     "value": "54.0",
+     "threshold": "50〜72"
+    },
+    {
+     "key": "breakout",
+     "label": "直近20日高値ブレイク",
+     "passed": false,
+     "value": "終値 25.5 / 高値 26.7",
+     "threshold": "終値 > 前日までの20日高値"
+    }
+   ]
+  },
+  {
    "code": "BAX",
    "name": "Baxter International",
    "close": 25.99,
@@ -1227,312 +1533,6 @@
      "label": "直近20日高値ブレイク",
      "passed": false,
      "value": "終値 26.0 / 高値 27.6",
-     "threshold": "終値 > 前日までの20日高値"
-    }
-   ]
-  },
-  {
-   "code": "GE",
-   "name": "GE Aerospace",
-   "close": 339.54,
-   "passed": 4,
-   "total": 6,
-   "checks": [
-    {
-     "key": "trend",
-     "label": "25/75日線の上で順行",
-     "passed": true,
-     "value": "終値 339.5 / 25日 325.3 / 75日 320.9",
-     "threshold": "終値 > 25日線 > 75日線"
-    },
-    {
-     "key": "ma_slope",
-     "label": "25日線が上向き",
-     "passed": true,
-     "value": "5日前比 2.57%",
-     "threshold": "> 0%"
-    },
-    {
-     "key": "deviation",
-     "label": "25日線乖離が過熱でない",
-     "passed": true,
-     "value": "4.4%",
-     "threshold": "≤ 10%"
-    },
-    {
-     "key": "volume_surge",
-     "label": "出来高急増",
-     "passed": false,
-     "value": "1.09倍（20日平均比）",
-     "threshold": "≥ 1.5倍"
-    },
-    {
-     "key": "rsi",
-     "label": "RSI(14)",
-     "passed": true,
-     "value": "60.8",
-     "threshold": "50〜72"
-    },
-    {
-     "key": "breakout",
-     "label": "直近20日高値ブレイク",
-     "passed": false,
-     "value": "終値 339.5 / 高値 343.6",
-     "threshold": "終値 > 前日までの20日高値"
-    }
-   ]
-  },
-  {
-   "code": "KHC",
-   "name": "Kraft Heinz",
-   "close": 25.45,
-   "passed": 4,
-   "total": 6,
-   "checks": [
-    {
-     "key": "trend",
-     "label": "25/75日線の上で順行",
-     "passed": true,
-     "value": "終値 25.5 / 25日 25.1 / 75日 24.4",
-     "threshold": "終値 > 25日線 > 75日線"
-    },
-    {
-     "key": "ma_slope",
-     "label": "25日線が上向き",
-     "passed": true,
-     "value": "5日前比 0.82%",
-     "threshold": "> 0%"
-    },
-    {
-     "key": "deviation",
-     "label": "25日線乖離が過熱でない",
-     "passed": true,
-     "value": "1.6%",
-     "threshold": "≤ 10%"
-    },
-    {
-     "key": "volume_surge",
-     "label": "出来高急増",
-     "passed": false,
-     "value": "1.08倍（20日平均比）",
-     "threshold": "≥ 1.5倍"
-    },
-    {
-     "key": "rsi",
-     "label": "RSI(14)",
-     "passed": true,
-     "value": "54.0",
-     "threshold": "50〜72"
-    },
-    {
-     "key": "breakout",
-     "label": "直近20日高値ブレイク",
-     "passed": false,
-     "value": "終値 25.5 / 高値 26.7",
-     "threshold": "終値 > 前日までの20日高値"
-    }
-   ]
-  },
-  {
-   "code": "ETR",
-   "name": "Entergy",
-   "close": 110.13,
-   "passed": 4,
-   "total": 6,
-   "checks": [
-    {
-     "key": "trend",
-     "label": "25/75日線の上で順行",
-     "passed": true,
-     "value": "終値 110.1 / 25日 109.0 / 75日 105.4",
-     "threshold": "終値 > 25日線 > 75日線"
-    },
-    {
-     "key": "ma_slope",
-     "label": "25日線が上向き",
-     "passed": true,
-     "value": "5日前比 0.32%",
-     "threshold": "> 0%"
-    },
-    {
-     "key": "deviation",
-     "label": "25日線乖離が過熱でない",
-     "passed": true,
-     "value": "1.1%",
-     "threshold": "≤ 10%"
-    },
-    {
-     "key": "volume_surge",
-     "label": "出来高急増",
-     "passed": false,
-     "value": "1.05倍（20日平均比）",
-     "threshold": "≥ 1.5倍"
-    },
-    {
-     "key": "rsi",
-     "label": "RSI(14)",
-     "passed": true,
-     "value": "58.3",
-     "threshold": "50〜72"
-    },
-    {
-     "key": "breakout",
-     "label": "直近20日高値ブレイク",
-     "passed": false,
-     "value": "終値 110.1 / 高値 112.3",
-     "threshold": "終値 > 前日までの20日高値"
-    }
-   ]
-  },
-  {
-   "code": "TRV",
-   "name": "Travelers Companies (The)",
-   "close": 402.18,
-   "passed": 4,
-   "total": 6,
-   "checks": [
-    {
-     "key": "trend",
-     "label": "25/75日線の上で順行",
-     "passed": true,
-     "value": "終値 402.2 / 25日 399.9 / 75日 381.9",
-     "threshold": "終値 > 25日線 > 75日線"
-    },
-    {
-     "key": "ma_slope",
-     "label": "25日線が上向き",
-     "passed": true,
-     "value": "5日前比 0.26%",
-     "threshold": "> 0%"
-    },
-    {
-     "key": "deviation",
-     "label": "25日線乖離が過熱でない",
-     "passed": true,
-     "value": "0.6%",
-     "threshold": "≤ 10%"
-    },
-    {
-     "key": "volume_surge",
-     "label": "出来高急増",
-     "passed": false,
-     "value": "1.05倍（20日平均比）",
-     "threshold": "≥ 1.5倍"
-    },
-    {
-     "key": "rsi",
-     "label": "RSI(14)",
-     "passed": true,
-     "value": "54.2",
-     "threshold": "50〜72"
-    },
-    {
-     "key": "breakout",
-     "label": "直近20日高値ブレイク",
-     "passed": false,
-     "value": "終値 402.2 / 高値 418.0",
-     "threshold": "終値 > 前日までの20日高値"
-    }
-   ]
-  },
-  {
-   "code": "VMC",
-   "name": "Vulcan Materials Company",
-   "close": 290.05,
-   "passed": 4,
-   "total": 6,
-   "checks": [
-    {
-     "key": "trend",
-     "label": "25/75日線の上で順行",
-     "passed": true,
-     "value": "終値 290.0 / 25日 284.1 / 75日 264.7",
-     "threshold": "終値 > 25日線 > 75日線"
-    },
-    {
-     "key": "ma_slope",
-     "label": "25日線が上向き",
-     "passed": true,
-     "value": "5日前比 1.91%",
-     "threshold": "> 0%"
-    },
-    {
-     "key": "deviation",
-     "label": "25日線乖離が過熱でない",
-     "passed": true,
-     "value": "2.1%",
-     "threshold": "≤ 10%"
-    },
-    {
-     "key": "volume_surge",
-     "label": "出来高急増",
-     "passed": false,
-     "value": "1.02倍（20日平均比）",
-     "threshold": "≥ 1.5倍"
-    },
-    {
-     "key": "rsi",
-     "label": "RSI(14)",
-     "passed": true,
-     "value": "59.0",
-     "threshold": "50〜72"
-    },
-    {
-     "key": "breakout",
-     "label": "直近20日高値ブレイク",
-     "passed": false,
-     "value": "終値 290.0 / 高値 302.6",
-     "threshold": "終値 > 前日までの20日高値"
-    }
-   ]
-  },
-  {
-   "code": "LMT",
-   "name": "Lockheed Martin",
-   "close": 618.28,
-   "passed": 4,
-   "total": 6,
-   "checks": [
-    {
-     "key": "trend",
-     "label": "25/75日線の上で順行",
-     "passed": true,
-     "value": "終値 618.3 / 25日 596.6 / 75日 557.4",
-     "threshold": "終値 > 25日線 > 75日線"
-    },
-    {
-     "key": "ma_slope",
-     "label": "25日線が上向き",
-     "passed": false,
-     "value": "5日前比 -0.20%",
-     "threshold": "> 0%"
-    },
-    {
-     "key": "deviation",
-     "label": "25日線乖離が過熱でない",
-     "passed": true,
-     "value": "3.6%",
-     "threshold": "≤ 10%"
-    },
-    {
-     "key": "volume_surge",
-     "label": "出来高急増",
-     "passed": false,
-     "value": "1.02倍（20日平均比）",
-     "threshold": "≥ 1.5倍"
-    },
-    {
-     "key": "rsi",
-     "label": "RSI(14)",
-     "passed": true,
-     "value": "61.6",
-     "threshold": "50〜72"
-    },
-    {
-     "key": "breakout",
-     "label": "直近20日高値ブレイク",
-     "passed": true,
-     "value": "終値 618.3 / 高値 616.7",
      "threshold": "終値 > 前日までの20日高値"
     }
    ]
@@ -1727,7 +1727,7 @@
   {
    "code": "IDXX",
    "name": "Idexx Laboratories",
-   "close": 712.04,
+   "close": 712.05,
    "passed": 4,
    "total": 4,
    "checks": [
