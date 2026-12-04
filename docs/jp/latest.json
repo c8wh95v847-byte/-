@@ -3,19 +3,14 @@
  "market_name": "日本株（日経225）",
  "currency": "JPY",
  "as_of": "2026-12-03",
- "generated_at": "2026-12-03T09:07:08+00:00",
+ "generated_at": "2026-12-04T15:58:29+00:00",
  "providers": {
   "price": "yfinance",
   "fundamentals": "yfinance"
  },
  "universe_size": 225,
- "evaluated": 224,
- "skipped": [
-  {
-   "code": "2432",
-   "reason": "株価データ不足"
-  }
- ],
+ "evaluated": 225,
+ "skipped": [],
  "criteria": {
   "swing": {
    "min_passed": 4,
@@ -144,7 +139,7 @@
   "9602",
   "2871"
  ],
- "swing_total": 53,
+ "swing_total": 54,
  "long_total": 44,
  "stocks": [
   {
@@ -7595,6 +7590,168 @@
       974023000000.0,
       967758000000.0,
       818321000000.0
+     ],
+     "source": "yfinance"
+    }
+   }
+  },
+  {
+   "code": "2432",
+   "name": "ディー・エヌ・エー",
+   "close": 2624.0,
+   "change_pct": 0.23,
+   "avg_turnover": 2915362728,
+   "liquid": true,
+   "swing": {
+    "candidate": true,
+    "passed": 4,
+    "total": 6,
+    "metrics": {
+     "close": 2624.0,
+     "sma25": 2599.66,
+     "sma75": 2557.5133,
+     "ma_slope_pct": 0.3226,
+     "deviation_pct": 0.9363,
+     "volume_ratio": 0.7863,
+     "rsi": 54.1857,
+     "prior_high": 2714.0
+    },
+    "checks": [
+     {
+      "key": "trend",
+      "label": "25/75日線の上で順行",
+      "passed": true,
+      "value": "終値 2,624.0 / 25日 2,599.7 / 75日 2,557.5",
+      "threshold": "終値 > 25日線 > 75日線"
+     },
+     {
+      "key": "ma_slope",
+      "label": "25日線が上向き",
+      "passed": true,
+      "value": "5日前比 0.32%",
+      "threshold": "> 0%"
+     },
+     {
+      "key": "deviation",
+      "label": "25日線乖離が過熱でない",
+      "passed": true,
+      "value": "0.9%",
+      "threshold": "≤ 8%"
+     },
+     {
+      "key": "volume_surge",
+      "label": "出来高急増",
+      "passed": false,
+      "value": "0.79倍（20日平均比）",
+      "threshold": "≥ 1.5倍"
+     },
+     {
+      "key": "rsi",
+      "label": "RSI(14)",
+      "passed": true,
+      "value": "54.2",
+      "threshold": "50〜70"
+     },
+     {
+      "key": "breakout",
+      "label": "直近20日高値ブレイク",
+      "passed": false,
+      "value": "終値 2,624.0 / 高値 2,714.0",
+      "threshold": "終値 > 前日までの20日高値"
+     }
+    ]
+   },
+   "long": {
+    "candidate": false,
+    "passed": 2,
+    "total": 4,
+    "metrics": {
+     "fiscal_year": "2026-03-31",
+     "roe_pct": 8.0311,
+     "operating_cf": null,
+     "equity_ratio_pct": 69.8053,
+     "growth_streak": 0
+    },
+    "checks": [
+     {
+      "key": "roe",
+      "label": "ROE",
+      "passed": true,
+      "value": "8.0%",
+      "threshold": "≥ 8%"
+     },
+     {
+      "key": "operating_cf",
+      "label": "営業CFが3期連続プラス",
+      "passed": false,
+      "value": "— / 390億 / -108億（新→旧）",
+      "threshold": "3期すべて > 0"
+     },
+     {
+      "key": "equity_ratio",
+      "label": "自己資本比率",
+      "passed": true,
+      "value": "69.8%",
+      "threshold": "≥ 40%"
+     },
+     {
+      "key": "growth",
+      "label": "増収増益が2期連続",
+      "passed": false,
+      "value": "0期連続（直近 売上 -9.9% / 営業利益 -35.5%）",
+      "threshold": "売上・営業利益とも2期連続で前期比増"
+     }
+    ],
+    "fundamentals": {
+     "code": "2432",
+     "fiscal_years": [
+      "2026-03-31",
+      "2025-03-31",
+      "2024-03-31",
+      "2023-03-31",
+      "2022-03-31"
+     ],
+     "revenue": [
+      147700000000.0,
+      163997000000.0,
+      136733000000.0,
+      134914000000.0,
+      null
+     ],
+     "operating_income": [
+      18694000000.0,
+      28973000000.0,
+      -28269000000.0,
+      4203000000.0,
+      null
+     ],
+     "net_income": [
+      19048000000.0,
+      24193000000.0,
+      -28682000000.0,
+      8857000000.0,
+      null
+     ],
+     "operating_cf": [
+      null,
+      38999000000.0,
+      -10839000000.0,
+      10808000000.0,
+      18375000000.0
+     ],
+     "total_assets": [
+      333244000000.0,
+      394188000000.0,
+      335708000000.0,
+      348942000000.0,
+      null
+     ],
+     "equity": [
+      232622000000.0,
+      241734000000.0,
+      209204000000.0,
+      221626000000.0,
+      null
      ],
      "source": "yfinance"
     }
