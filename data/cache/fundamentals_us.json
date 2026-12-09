@@ -19203,7 +19203,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-01",
+"fetched": "2026-12-09",
 "provider": "yfinance"
 },
 "OMC": {
@@ -25035,7 +25035,7 @@ null
 12564304000.0
 ]
 },
-"fetched": "2026-12-01",
+"fetched": "2026-12-09",
 "provider": "yfinance"
 },
 "TXN": {
