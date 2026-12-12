@@ -153,7 +153,7 @@ null
 138805000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "ABNB": {
@@ -210,7 +210,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "ABT": {
@@ -873,7 +873,7 @@ null
 131738000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "AIG": {
@@ -1315,7 +1315,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "AMAT": {
@@ -1422,7 +1422,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "AMD": {
@@ -1800,7 +1800,7 @@ null
 6775410000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "AON": {
@@ -1907,7 +1907,7 @@ null
 3332300000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "APA": {
@@ -2192,7 +2192,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "APTV": {
@@ -2363,7 +2363,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "ATO": {
@@ -3126,7 +3126,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "BEN": {
@@ -4103,7 +4103,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "CASY": {
@@ -4580,10 +4580,10 @@ null
 null
 ],
 "revenue": [
-22424100000.0,
-20998700000.0,
-21376000000.0,
-23748700000.0,
+22309300000.0,
+20890800000.0,
+21263200000.0,
+23617900000.0,
 null
 ],
 "source": "yfinance",
@@ -4595,7 +4595,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "CEG": {
@@ -4652,7 +4652,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "CF": {
@@ -4766,7 +4766,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "CHD": {
@@ -5735,10 +5735,10 @@ null
 null
 ],
 "revenue": [
-7181325000.0,
-6564028000.0,
-3108383000.0,
-3194208000.0,
+6883438000.0,
+6293246000.0,
+2926540000.0,
+3148815000.0,
 null
 ],
 "source": "yfinance",
@@ -5750,7 +5750,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "COO": {
@@ -6349,7 +6349,7 @@ null
 5026540000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "CSCO": {
@@ -6712,10 +6712,10 @@ null
 null
 ],
 "revenue": [
-20322000000.0,
-13673000000.0,
-10771000000.0,
-13604000000.0,
+18589000000.0,
+12522000000.0,
+10018000000.0,
+12863000000.0,
 null
 ],
 "source": "yfinance",
@@ -6727,7 +6727,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "CVS": {
@@ -7005,7 +7005,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "DD": {
@@ -7112,7 +7112,7 @@ null
 3004852000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "DE": {
@@ -7269,7 +7269,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "DG": {
@@ -7832,7 +7832,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "DPZ": {
@@ -9500,7 +9500,7 @@ null
 15468000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "EXPD": {
@@ -9785,7 +9785,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "FAST": {
@@ -10056,7 +10056,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "FE": {
@@ -10583,8 +10583,8 @@ null
 null
 ],
 "revenue": [
-17126000000.0,
-16300000000.0,
+15397000000.0,
+14645000000.0,
 13980000000.0,
 14913000000.0,
 null
@@ -10598,7 +10598,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "FOXA": {
@@ -10640,8 +10640,8 @@ null
 null
 ],
 "revenue": [
-17126000000.0,
-16300000000.0,
+15397000000.0,
+14645000000.0,
 13980000000.0,
 14913000000.0,
 null
@@ -10655,7 +10655,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "FRT": {
@@ -10883,7 +10883,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "GD": {
@@ -10990,7 +10990,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "GE": {
@@ -11104,7 +11104,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "GEN": {
@@ -11218,7 +11218,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "GILD": {
@@ -11589,7 +11589,7 @@ null
 365264000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "GOOGL": {
@@ -12337,10 +12337,10 @@ null
 null
 ],
 "revenue": [
-12039000000.0,
-11174000000.0,
-10235000000.0,
-8773000000.0,
+4702000000.0,
+4514000000.0,
+4230000000.0,
+3634000000.0,
 null
 ],
 "source": "yfinance",
@@ -12352,7 +12352,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "HON": {
@@ -12452,7 +12452,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "HOOD": {
@@ -12494,10 +12494,10 @@ null
 null
 ],
 "revenue": [
-4473000000.0,
-2951000000.0,
-1865000000.0,
-1358000000.0,
+4142000000.0,
+2756000000.0,
+1714000000.0,
+1238000000.0,
 null
 ],
 "source": "yfinance",
@@ -12509,7 +12509,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "HPE": {
@@ -12559,7 +12559,7 @@ null
 57123000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "HPQ": {
@@ -12887,7 +12887,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "HUM": {
@@ -13586,7 +13586,7 @@ null
 18536708000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "IP": {
@@ -13700,7 +13700,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "IR": {
@@ -13757,7 +13757,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "IRM": {
@@ -14527,42 +14527,36 @@ null
 "data": {
 "code": "KEYS",
 "equity": [
-null,
 5881000000.0,
 5105000000.0,
 4654000000.0,
 4161000000.0
 ],
 "fiscal_years": [
-"2026-10-31",
 "2025-10-31",
 "2024-10-31",
 "2023-10-31",
 "2022-10-31"
 ],
 "net_income": [
-null,
 850000000.0,
 614000000.0,
 1057000000.0,
 1124000000.0
 ],
 "operating_cf": [
-null,
 1409000000.0,
 1052000000.0,
 1408000000.0,
 1144000000.0
 ],
 "operating_income": [
-null,
 876000000.0,
 833000000.0,
 1358000000.0,
 1334000000.0
 ],
 "revenue": [
-null,
 5375000000.0,
 4979000000.0,
 5464000000.0,
@@ -14570,14 +14564,13 @@ null,
 ],
 "source": "yfinance",
 "total_assets": [
-null,
 11301000000.0,
 9269000000.0,
 8683000000.0,
 8098000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "KHC": {
@@ -14634,7 +14627,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "KIM": {
@@ -15518,7 +15511,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "LLY": {
@@ -16708,10 +16701,10 @@ null
 null
 ],
 "revenue": [
-200966000000.0,
-164501000000.0,
-134902000000.0,
-116609000000.0,
+198382000000.0,
+162779000000.0,
+133844000000.0,
+115801000000.0,
 null
 ],
 "source": "yfinance",
@@ -16723,7 +16716,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "MGM": {
@@ -17323,10 +17316,10 @@ null
 9420000000.0
 ],
 "revenue": [
-1922000000.0,
-3199000000.0,
-6754000000.0,
-18875000000.0
+3304000000.0,
+4517000000.0,
+8203000000.0,
+18435000000.0
 ],
 "source": "yfinance",
 "total_assets": [
@@ -17336,7 +17329,7 @@ null
 25858000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "MRSH": {
@@ -17892,7 +17885,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "NDAQ": {
@@ -18391,7 +18384,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "NRG": {
@@ -18832,10 +18825,10 @@ null
 null
 ],
 "revenue": [
-9028000000.0,
-8452000000.0,
-8252000000.0,
-8012000000.0,
+8350000000.0,
+7833000000.0,
+7593000000.0,
+7379000000.0,
 null
 ],
 "source": "yfinance",
@@ -18847,7 +18840,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "NWSA": {
@@ -18889,10 +18882,10 @@ null
 null
 ],
 "revenue": [
-9028000000.0,
-8452000000.0,
-8252000000.0,
-8012000000.0,
+8350000000.0,
+7833000000.0,
+7593000000.0,
+7379000000.0,
 null
 ],
 "source": "yfinance",
@@ -18904,7 +18897,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "NXPI": {
@@ -19453,7 +19446,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "OXY": {
@@ -19567,7 +19560,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "PANW": {
@@ -19624,7 +19617,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "PAYX": {
@@ -20401,7 +20394,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "PM": {
@@ -20993,7 +20986,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "PTC": {
@@ -21157,7 +21150,7 @@ null
 78624000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "Q": {
@@ -21207,7 +21200,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "QCOM": {
@@ -21358,10 +21351,10 @@ null
 -172162000.0
 ],
 "revenue": [
-2202506000.0,
-1300205000.0,
-804029000.0,
-666701000.0
+2062480000.0,
+1185456000.0,
+788782000.0,
+652562000.0
 ],
 "source": "yfinance",
 "total_assets": [
@@ -21371,7 +21364,7 @@ null
 1599711000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "REG": {
@@ -22897,7 +22890,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "SPG": {
@@ -23410,7 +23403,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "SWK": {
@@ -23574,7 +23567,7 @@ null
 104564000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "SYK": {
@@ -25285,7 +25278,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "UDR": {
@@ -25820,7 +25813,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "VICI": {
@@ -25862,10 +25855,10 @@ null
 null
 ],
 "revenue": [
-4006116000.0,
-3849205000.0,
-3611988000.0,
-2600697000.0,
+3928637000.0,
+3771783000.0,
+3538662000.0,
+2541068000.0,
 null
 ],
 "source": "yfinance",
@@ -25877,7 +25870,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "VLO": {
@@ -25984,7 +25977,7 @@ null
 4825000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "VMC": {
@@ -26262,7 +26255,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "VRTX": {
@@ -26364,7 +26357,7 @@ null
 17738000000.0,
 17224000000.0,
 14779000000.0,
-13728000000.0,
+15631000000.0,
 null
 ],
 "source": "yfinance",
@@ -26376,7 +26369,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "VTR": {
@@ -26747,7 +26740,7 @@ null
 13486000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "WDC": {
@@ -27709,7 +27702,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 },
 "YUM": {
@@ -27930,7 +27923,7 @@ null
 14925000000.0
 ]
 },
-"fetched": "2026-12-04",
+"fetched": "2026-12-12",
 "provider": "yfinance"
 }
 }
