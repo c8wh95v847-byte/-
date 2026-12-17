@@ -19175,7 +19175,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-09",
+"fetched": "2026-12-17",
 "provider": "yfinance"
 },
 "OMC": {
@@ -21635,7 +21635,7 @@ null
 null
 ]
 },
-"fetched": "2026-12-08",
+"fetched": "2026-12-17",
 "provider": "yfinance"
 },
 "RL": {
@@ -22619,7 +22619,7 @@ null
 3294891000.0
 ]
 },
-"fetched": "2026-12-08",
+"fetched": "2026-12-17",
 "provider": "yfinance"
 },
 "SNA": {
@@ -25000,7 +25000,7 @@ null
 12564304000.0
 ]
 },
-"fetched": "2026-12-09",
+"fetched": "2026-12-17",
 "provider": "yfinance"
 },
 "TXN": {
