@@ -3,18 +3,14 @@
  "market_name": "米国株（S&P500）",
  "currency": "USD",
  "as_of": "2026-12-16",
- "generated_at": "2026-12-17T02:35:46+00:00",
+ "generated_at": "2026-12-18T01:35:02+00:00",
  "providers": {
   "price": "yfinance",
   "fundamentals": "yfinance"
  },
  "universe_size": 503,
- "evaluated": 501,
+ "evaluated": 502,
  "skipped": [
-  {
-   "code": "HUBB",
-   "reason": "最終取引日が古い（2026-12-15）"
-  },
   {
    "code": "VYLR",
    "reason": "株価データ不足"
@@ -102,10 +98,10 @@
   "TDG",
   "MPWR",
   "CPRT",
+  "LYV",
   "WELL",
   "CASY",
   "UDR",
-  "LYV",
   "NDAQ",
   "AWK",
   "HONA",
@@ -149,7 +145,7 @@
   "APH"
  ],
  "swing_total": 48,
- "long_total": 90,
+ "long_total": 91,
  "stocks": [
   {
    "code": "MMM",
@@ -635,7 +631,7 @@
    "name": "AbbVie",
    "close": 284.5,
    "change_pct": 1.42,
-   "avg_turnover": 1778762245,
+   "avg_turnover": 1779117870,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -647,7 +643,7 @@
      "sma75": 278.2653,
      "ma_slope_pct": -0.3594,
      "deviation_pct": -1.8586,
-     "volume_ratio": 1.4694,
+     "volume_ratio": 1.4737,
      "rsi": 45.5491,
      "prior_high": 302.98
     },
@@ -952,7 +948,7 @@
    "name": "Adobe Inc.",
    "close": 201.28,
    "change_pct": 1.59,
-   "avg_turnover": 1185353511,
+   "avg_turnover": 1185881871,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -964,7 +960,7 @@
      "sma75": 240.1404,
      "ma_slope_pct": -3.3387,
      "deviation_pct": -9.4746,
-     "volume_ratio": 0.9518,
+     "volume_ratio": 0.9613,
      "rsi": 33.431,
      "prior_high": 243.63
     },
@@ -994,7 +990,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.95倍（20日平均比）",
+      "value": "0.96倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -1107,7 +1103,7 @@
    "name": "Advanced Micro Devices",
    "close": 454.45,
    "change_pct": 9.3,
-   "avg_turnover": 15272264351,
+   "avg_turnover": 15275216003,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -1119,7 +1115,7 @@
      "sma75": 519.0923,
      "ma_slope_pct": -2.2064,
      "deviation_pct": -1.2386,
-     "volume_ratio": 0.867,
+     "volume_ratio": 0.8707,
      "rsi": 49.6193,
      "prior_high": 555.01
     },
@@ -1741,7 +1737,7 @@
    "name": "Airbnb",
    "close": 182.21,
    "change_pct": 1.16,
-   "avg_turnover": 849464433,
+   "avg_turnover": 849656664,
    "liquid": true,
    "swing": {
     "candidate": true,
@@ -1753,7 +1749,7 @@
      "sma75": 173.1613,
      "ma_slope_pct": 0.1794,
      "deviation_pct": 0.5772,
-     "volume_ratio": 0.9723,
+     "volume_ratio": 0.9768,
      "rsi": 51.4761,
      "prior_high": 191.56
     },
@@ -1783,7 +1779,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.97倍（20日平均比）",
+      "value": "0.98倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -3023,7 +3019,7 @@
    "name": "Alphabet Inc. (Class A)",
    "close": 266.0,
    "change_pct": 1.31,
-   "avg_turnover": 10467352012,
+   "avg_turnover": 10468846932,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -3035,7 +3031,7 @@
      "sma75": 314.0666,
      "ma_slope_pct": -1.329,
      "deviation_pct": -5.4378,
-     "volume_ratio": 0.9182,
+     "volume_ratio": 0.9212,
      "rsi": 37.2406,
      "prior_high": 301.4475
     },
@@ -3178,7 +3174,7 @@
    "name": "Alphabet Inc. (Class C)",
    "close": 261.96,
    "change_pct": 1.17,
-   "avg_turnover": 6743877657,
+   "avg_turnover": 6745533245,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -3190,7 +3186,7 @@
      "sma75": 310.9585,
      "ma_slope_pct": -1.4977,
      "deviation_pct": -5.8161,
-     "volume_ratio": 0.8386,
+     "volume_ratio": 0.8437,
      "rsi": 36.0621,
      "prior_high": 297.9172
     },
@@ -3495,7 +3491,7 @@
    "name": "Amazon",
    "close": 250.29,
    "change_pct": -0.23,
-   "avg_turnover": 11018401141,
+   "avg_turnover": 11019190806,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -3507,7 +3503,7 @@
      "sma75": 255.0551,
      "ma_slope_pct": -1.027,
      "deviation_pct": -2.5354,
-     "volume_ratio": 1.161,
+     "volume_ratio": 1.1625,
      "rsi": 45.0531,
      "prior_high": 274.0
     },
@@ -6066,7 +6062,7 @@
    "name": "Apple Inc.",
    "close": 326.57,
    "change_pct": -0.34,
-   "avg_turnover": 14797386491,
+   "avg_turnover": 14797900839,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -6078,7 +6074,7 @@
      "sma75": 340.7316,
      "ma_slope_pct": -0.7631,
      "deviation_pct": -6.2047,
-     "volume_ratio": 1.3175,
+     "volume_ratio": 1.3183,
      "rsi": 32.4341,
      "prior_high": 359.5
     },
@@ -6228,7 +6224,7 @@
    "name": "Applied Materials",
    "close": 304.9,
    "change_pct": 5.09,
-   "avg_turnover": 2519634925,
+   "avg_turnover": 2519938301,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -6240,7 +6236,7 @@
      "sma75": 403.9993,
      "ma_slope_pct": -3.0798,
      "deviation_pct": -7.8072,
-     "volume_ratio": 1.0403,
+     "volume_ratio": 1.0428,
      "rsi": 42.5088,
      "prior_high": 367.63
     },
@@ -9123,7 +9119,7 @@
    "name": "Bank of America",
    "close": 44.78,
    "change_pct": 1.29,
-   "avg_turnover": 2090561059,
+   "avg_turnover": 2090604943,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -9135,7 +9131,7 @@
      "sma75": 52.1118,
      "ma_slope_pct": -2.1758,
      "deviation_pct": -5.8308,
-     "volume_ratio": 1.4037,
+     "volume_ratio": 1.4041,
      "rsi": 29.0224,
      "prior_high": 49.822
     },
@@ -10236,7 +10232,7 @@
    "name": "Blackstone Inc.",
    "close": 108.48,
    "change_pct": -0.23,
-   "avg_turnover": 495986861,
+   "avg_turnover": 496307419,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -10248,7 +10244,7 @@
      "sma75": 118.2237,
      "ma_slope_pct": -1.9302,
      "deviation_pct": -7.6348,
-     "volume_ratio": 1.4053,
+     "volume_ratio": 1.4196,
      "rsi": 35.1131,
      "prior_high": 126.67
     },
@@ -10278,7 +10274,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.41倍（20日平均比）",
+      "value": "1.42倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -10553,7 +10549,7 @@
    "name": "Bloom Energy",
    "close": 192.02,
    "change_pct": 7.78,
-   "avg_turnover": 3026361669,
+   "avg_turnover": 3027138390,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -10565,7 +10561,7 @@
      "sma75": 225.4724,
      "ma_slope_pct": -0.3728,
      "deviation_pct": 3.3504,
-     "volume_ratio": 0.7491,
+     "volume_ratio": 0.7541,
      "rsi": 49.9684,
      "prior_high": 234.15
     },
@@ -10877,7 +10873,7 @@
    "name": "Boeing",
    "close": 150.52,
    "change_pct": 0.23,
-   "avg_turnover": 1245084957,
+   "avg_turnover": 1245415349,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -10889,7 +10885,7 @@
      "sma75": 182.0492,
      "ma_slope_pct": -2.3521,
      "deviation_pct": -8.3405,
-     "volume_ratio": 1.5875,
+     "volume_ratio": 1.5934,
      "rsi": 29.5563,
      "prior_high": 177.8
     },
@@ -11518,7 +11514,7 @@
    "name": "Broadcom",
    "close": 360.68,
    "change_pct": 3.07,
-   "avg_turnover": 10970608699,
+   "avg_turnover": 10972228152,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -11530,7 +11526,7 @@
      "sma75": 341.3512,
      "ma_slope_pct": 2.0908,
      "deviation_pct": 8.5973,
-     "volume_ratio": 1.1476,
+     "volume_ratio": 1.1503,
      "rsi": 60.1335,
      "prior_high": 369.26
     },
@@ -15491,7 +15487,7 @@
    "name": "Charter Communications",
    "close": 172.35,
    "change_pct": -0.65,
-   "avg_turnover": 522206195,
+   "avg_turnover": 522353555,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -15503,7 +15499,7 @@
      "sma75": 130.5144,
      "ma_slope_pct": 7.0946,
      "deviation_pct": 13.6076,
-     "volume_ratio": 0.851,
+     "volume_ratio": 0.8561,
      "rsi": 67.2918,
      "prior_high": 184.39
     },
@@ -15533,7 +15529,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.85倍（20日平均比）",
+      "value": "0.86倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -15653,7 +15649,7 @@
    "name": "Chevron Corporation",
    "close": 192.81,
    "change_pct": 0.73,
-   "avg_turnover": 1710576366,
+   "avg_turnover": 1710909927,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -15665,7 +15661,7 @@
      "sma75": 211.939,
      "ma_slope_pct": -1.2487,
      "deviation_pct": -7.7523,
-     "volume_ratio": 1.3042,
+     "volume_ratio": 1.3085,
      "rsi": 27.6632,
      "prior_high": 217.83
     },
@@ -15695,7 +15691,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.30倍（20日平均比）",
+      "value": "1.31倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -16921,7 +16917,7 @@
    "name": "Cisco",
    "close": 120.15,
    "change_pct": 1.44,
-   "avg_turnover": 2798592070,
+   "avg_turnover": 2798857001,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -16933,7 +16929,7 @@
      "sma75": 106.931,
      "ma_slope_pct": 4.0342,
      "deviation_pct": 15.0051,
-     "volume_ratio": 1.1512,
+     "volume_ratio": 1.1529,
      "rsi": 67.791,
      "prior_high": 124.49
     },
@@ -17879,7 +17875,7 @@
    "name": "Coca-Cola Company (The)",
    "close": 93.14,
    "change_pct": -0.2,
-   "avg_turnover": 1937527364,
+   "avg_turnover": 1937788621,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -17891,7 +17887,7 @@
      "sma75": 91.7488,
      "ma_slope_pct": -0.3418,
      "deviation_pct": -2.9381,
-     "volume_ratio": 0.9681,
+     "volume_ratio": 0.9708,
      "rsi": 41.1847,
      "prior_high": 99.0597
     },
@@ -18196,7 +18192,7 @@
    "name": "Coherent Corp.",
    "close": 258.98,
    "change_pct": 3.1,
-   "avg_turnover": 1936575011,
+   "avg_turnover": 1937024341,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -18208,7 +18204,7 @@
      "sma75": 255.7423,
      "ma_slope_pct": 4.6919,
      "deviation_pct": 11.6859,
-     "volume_ratio": 0.6775,
+     "volume_ratio": 0.6815,
      "rsi": 56.8269,
      "prior_high": 276.75
     },
@@ -18351,7 +18347,7 @@
    "name": "Coinbase",
    "close": 86.57,
    "change_pct": -4.13,
-   "avg_turnover": 1079499664,
+   "avg_turnover": 1079848108,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -18363,7 +18359,7 @@
      "sma75": 151.0195,
      "ma_slope_pct": -7.6984,
      "deviation_pct": -18.5539,
-     "volume_ratio": 0.9811,
+     "volume_ratio": 0.9886,
      "rsi": 31.456,
      "prior_high": 121.61
     },
@@ -18393,7 +18389,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.98倍（20日平均比）",
+      "value": "0.99倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -18992,7 +18988,7 @@
    "name": "ConocoPhillips",
    "close": 123.54,
    "change_pct": 0.41,
-   "avg_turnover": 889208820,
+   "avg_turnover": 889370040,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -19004,7 +19000,7 @@
      "sma75": 135.8466,
      "ma_slope_pct": -1.1371,
      "deviation_pct": -8.6219,
-     "volume_ratio": 1.145,
+     "volume_ratio": 1.1489,
      "rsi": 29.2785,
      "prior_high": 143.55
     },
@@ -19034,7 +19030,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.14倍（20日平均比）",
+      "value": "1.15倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -19957,7 +19953,7 @@
    "name": "Corning Inc.",
    "close": 105.59,
    "change_pct": 6.48,
-   "avg_turnover": 871603034,
+   "avg_turnover": 871784121,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -19969,7 +19965,7 @@
      "sma75": 131.1431,
      "ma_slope_pct": -1.7191,
      "deviation_pct": -2.1437,
-     "volume_ratio": 1.1812,
+     "volume_ratio": 1.1854,
      "rsi": 45.9999,
      "prior_high": 122.2
     },
@@ -19999,7 +19995,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.18倍（20日平均比）",
+      "value": "1.19倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -20767,7 +20763,7 @@
    "name": "CrowdStrike",
    "close": 235.13,
    "change_pct": 1.46,
-   "avg_turnover": 3211150118,
+   "avg_turnover": 3211780266,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -20779,7 +20775,7 @@
      "sma75": 240.456,
      "ma_slope_pct": 0.5293,
      "deviation_pct": 0.6508,
-     "volume_ratio": 0.644,
+     "volume_ratio": 0.648,
      "rsi": 49.1234,
      "prior_high": 278.37
     },
@@ -20809,7 +20805,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.64倍（20日平均比）",
+      "value": "0.65倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -21570,7 +21566,7 @@
    "name": "Danaher Corporation",
    "close": 231.24,
    "change_pct": 4.2,
-   "avg_turnover": 731229483,
+   "avg_turnover": 731402913,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -21582,7 +21578,7 @@
      "sma75": 223.3766,
      "ma_slope_pct": -0.7213,
      "deviation_pct": 1.28,
-     "volume_ratio": 1.4512,
+     "volume_ratio": 1.4559,
      "rsi": 53.9011,
      "prior_high": 236.88
     },
@@ -21612,7 +21608,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.45倍（20日平均比）",
+      "value": "1.46倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -22514,7 +22510,7 @@
    "name": "Dell Technologies",
    "close": 322.7,
    "change_pct": 8.18,
-   "avg_turnover": 3274465260,
+   "avg_turnover": 3275067096,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -22526,7 +22522,7 @@
      "sma75": 442.9994,
      "ma_slope_pct": -1.7674,
      "deviation_pct": -1.987,
-     "volume_ratio": 0.679,
+     "volume_ratio": 0.6827,
      "rsi": 45.2764,
      "prior_high": 387.49
     },
@@ -22676,7 +22672,7 @@
    "name": "Delta Air Lines",
    "close": 79.4,
    "change_pct": -1.21,
-   "avg_turnover": 437281693,
+   "avg_turnover": 437502028,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -22688,7 +22684,7 @@
      "sma75": 81.9283,
      "ma_slope_pct": -1.8152,
      "deviation_pct": -4.8537,
-     "volume_ratio": 1.2158,
+     "volume_ratio": 1.2265,
      "rsi": 43.7214,
      "prior_high": 87.09
     },
@@ -22718,7 +22714,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.22倍（20日平均比）",
+      "value": "1.23倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -22838,7 +22834,7 @@
    "name": "Devon Energy",
    "close": 39.43,
    "change_pct": -0.18,
-   "avg_turnover": 555218759,
+   "avg_turnover": 555380028,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -22850,7 +22846,7 @@
      "sma75": 46.2029,
      "ma_slope_pct": -1.0122,
      "deviation_pct": -7.3988,
-     "volume_ratio": 1.2298,
+     "volume_ratio": 1.236,
      "rsi": 30.901,
      "prior_high": 45.3091
     },
@@ -22880,7 +22876,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.23倍（20日平均比）",
+      "value": "1.24倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -29438,7 +29434,7 @@
    "name": "ExxonMobil",
    "close": 146.9,
    "change_pct": 0.18,
-   "avg_turnover": 2269080295,
+   "avg_turnover": 2269263920,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -29450,7 +29446,7 @@
      "sma75": 165.4328,
      "ma_slope_pct": -1.6232,
      "deviation_pct": -8.3643,
-     "volume_ratio": 1.4626,
+     "volume_ratio": 1.4644,
      "rsi": 25.7834,
      "prior_high": 169.47
     },
@@ -30868,7 +30864,7 @@
    "name": "Fidelity National Information Services",
    "close": 22.98,
    "change_pct": -0.3,
-   "avg_turnover": 254252047,
+   "avg_turnover": 254265375,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -30880,7 +30876,7 @@
      "sma75": 31.9219,
      "ma_slope_pct": -4.0695,
      "deviation_pct": -10.9954,
-     "volume_ratio": 1.162,
+     "volume_ratio": 1.1632,
      "rsi": 30.3641,
      "prior_high": 27.8644
     },
@@ -31833,7 +31829,7 @@
    "name": "Ford Motor Company",
    "close": 11.43,
    "change_pct": 0.53,
-   "avg_turnover": 668367300,
+   "avg_turnover": 668388102,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -31845,7 +31841,7 @@
      "sma75": 12.2652,
      "ma_slope_pct": -1.4723,
      "deviation_pct": -2.4877,
-     "volume_ratio": 0.9789,
+     "volume_ratio": 0.9796,
      "rsi": 43.8722,
      "prior_high": 12.38
     },
@@ -32798,7 +32794,7 @@
    "name": "Freeport-McMoRan",
    "close": 48.11,
    "change_pct": 0.67,
-   "avg_turnover": 846129744,
+   "avg_turnover": 846163902,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -32810,7 +32806,7 @@
      "sma75": 63.5152,
      "ma_slope_pct": -4.0749,
      "deviation_pct": -7.9086,
-     "volume_ratio": 0.9993,
+     "volume_ratio": 1.0001,
      "rsi": 34.7381,
      "prior_high": 57.08
     },
@@ -34249,7 +34245,7 @@
    "name": "General Mills",
    "close": 30.29,
    "change_pct": -1.27,
-   "avg_turnover": 320552794,
+   "avg_turnover": 320572634,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -34261,7 +34257,7 @@
      "sma75": 34.0685,
      "ma_slope_pct": -2.4858,
      "deviation_pct": -10.0493,
-     "volume_ratio": 1.4783,
+     "volume_ratio": 1.4798,
      "rsi": 28.6712,
      "prior_high": 36.68
     },
@@ -35355,7 +35351,7 @@
    "name": "Goldman Sachs",
    "close": 792.94,
    "change_pct": 2.48,
-   "avg_turnover": 2059676056,
+   "avg_turnover": 2060282655,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -35367,7 +35363,7 @@
      "sma75": 891.4691,
      "ma_slope_pct": -2.4658,
      "deviation_pct": -4.4707,
-     "volume_ratio": 1.0033,
+     "volume_ratio": 1.0094,
      "rsi": 40.8653,
      "prior_high": 887.7907
     },
@@ -35397,7 +35393,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.00倍（20日平均比）",
+      "value": "1.01倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -36637,7 +36633,7 @@
    "name": "Hewlett Packard Enterprise",
    "close": 44.36,
    "change_pct": 4.03,
-   "avg_turnover": 962137550,
+   "avg_turnover": 962160395,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -36649,7 +36645,7 @@
      "sma75": 54.2044,
      "ma_slope_pct": -1.6839,
      "deviation_pct": -1.5563,
-     "volume_ratio": 1.0481,
+     "volume_ratio": 1.0486,
      "rsi": 46.4357,
      "prior_high": 50.8162
     },
@@ -38056,6 +38052,168 @@
    }
   },
   {
+   "code": "HUBB",
+   "name": "Hubbell Incorporated",
+   "close": 420.43,
+   "change_pct": 2.07,
+   "avg_turnover": 222803316,
+   "liquid": true,
+   "swing": {
+    "candidate": false,
+    "passed": 1,
+    "total": 6,
+    "metrics": {
+     "close": 420.43,
+     "sma25": 430.7741,
+     "sma75": 445.8881,
+     "ma_slope_pct": -0.5012,
+     "deviation_pct": -2.4013,
+     "volume_ratio": 0.9448,
+     "rsi": 44.9457,
+     "prior_high": 456.79
+    },
+    "checks": [
+     {
+      "key": "trend",
+      "label": "25/75日線の上で順行",
+      "passed": false,
+      "value": "終値 420.4 / 25日 430.8 / 75日 445.9",
+      "threshold": "終値 > 25日線 > 75日線"
+     },
+     {
+      "key": "ma_slope",
+      "label": "25日線が上向き",
+      "passed": false,
+      "value": "5日前比 -0.50%",
+      "threshold": "> 0%"
+     },
+     {
+      "key": "deviation",
+      "label": "25日線乖離が過熱でない",
+      "passed": true,
+      "value": "-2.4%",
+      "threshold": "≤ 10%"
+     },
+     {
+      "key": "volume_surge",
+      "label": "出来高急増",
+      "passed": false,
+      "value": "0.94倍（20日平均比）",
+      "threshold": "≥ 1.5倍"
+     },
+     {
+      "key": "rsi",
+      "label": "RSI(14)",
+      "passed": false,
+      "value": "44.9",
+      "threshold": "50〜72"
+     },
+     {
+      "key": "breakout",
+      "label": "直近20日高値ブレイク",
+      "passed": false,
+      "value": "終値 420.4 / 高値 456.8",
+      "threshold": "終値 > 前日までの20日高値"
+     }
+    ]
+   },
+   "long": {
+    "candidate": true,
+    "passed": 4,
+    "total": 4,
+    "metrics": {
+     "fiscal_year": "2025-12-31",
+     "roe_pct": 24.4502,
+     "operating_cf": 1029800000.0,
+     "equity_ratio_pct": 46.7614,
+     "growth_streak": 2
+    },
+    "checks": [
+     {
+      "key": "roe",
+      "label": "ROE",
+      "passed": true,
+      "value": "24.5%",
+      "threshold": "≥ 15%"
+     },
+     {
+      "key": "operating_cf",
+      "label": "営業CFが3期連続プラス",
+      "passed": true,
+      "value": "1.0B / 991.2M / 880.8M（新→旧）",
+      "threshold": "3期すべて > 0"
+     },
+     {
+      "key": "equity_ratio",
+      "label": "自己資本比率",
+      "passed": true,
+      "value": "46.8%",
+      "threshold": "≥ 25%"
+     },
+     {
+      "key": "growth",
+      "label": "増収増益が2期連続",
+      "passed": true,
+      "value": "2期連続（直近 売上 3.8% / 営業利益 10.6%）",
+      "threshold": "売上・営業利益とも2期連続で前期比増"
+     }
+    ],
+    "fundamentals": {
+     "code": "HUBB",
+     "fiscal_years": [
+      "2025-12-31",
+      "2024-12-31",
+      "2023-12-31",
+      "2022-12-31",
+      "2021-12-31"
+     ],
+     "revenue": [
+      5844600000.0,
+      5628500000.0,
+      5372900000.0,
+      4947900000.0,
+      null
+     ],
+     "operating_income": [
+      1208800000.0,
+      1093100000.0,
+      1027400000.0,
+      709100000.0,
+      null
+     ],
+     "net_income": [
+      885600000.0,
+      777500000.0,
+      749600000.0,
+      544500000.0,
+      null
+     ],
+     "operating_cf": [
+      1029800000.0,
+      991200000.0,
+      880800000.0,
+      583200000.0,
+      null
+     ],
+     "total_assets": [
+      8228800000.0,
+      6847700000.0,
+      6914000000.0,
+      5402600000.0,
+      null
+     ],
+     "equity": [
+      3847900000.0,
+      3396200000.0,
+      2877000000.0,
+      2360900000.0,
+      null
+     ],
+     "source": "yfinance"
+    }
+   }
+  },
+  {
    "code": "HUM",
    "name": "Humana",
    "close": 425.89,
@@ -38539,7 +38697,7 @@
    "name": "IBM",
    "close": 267.77,
    "change_pct": 0.8,
-   "avg_turnover": 1706485628,
+   "avg_turnover": 1706636918,
    "liquid": true,
    "swing": {
     "candidate": true,
@@ -38551,7 +38709,7 @@
      "sma75": 241.5361,
      "ma_slope_pct": 2.055,
      "deviation_pct": 5.6532,
-     "volume_ratio": 1.4495,
+     "volume_ratio": 1.4513,
      "rsi": 57.1938,
      "prior_high": 290.34
     },
@@ -39821,7 +39979,7 @@
    "name": "Intel",
    "close": 53.65,
    "change_pct": 4.54,
-   "avg_turnover": 6053816642,
+   "avg_turnover": 6054725473,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -39833,7 +39991,7 @@
      "sma75": 83.4015,
      "ma_slope_pct": -1.3582,
      "deviation_pct": -5.4865,
-     "volume_ratio": 0.9699,
+     "volume_ratio": 0.973,
      "rsi": 41.226,
      "prior_high": 63.92
     },
@@ -42202,7 +42360,7 @@
    "name": "Johnson & Johnson",
    "close": 253.5,
    "change_pct": -0.85,
-   "avg_turnover": 2238113017,
+   "avg_turnover": 2238732825,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -42214,7 +42372,7 @@
      "sma75": 266.4104,
      "ma_slope_pct": -1.4137,
      "deviation_pct": -5.8114,
-     "volume_ratio": 1.3183,
+     "volume_ratio": 1.3242,
      "rsi": 34.9214,
      "prior_high": 280.3221
     },
@@ -43801,7 +43959,7 @@
    "name": "KLA Corporation",
    "close": 140.91,
    "change_pct": 6.18,
-   "avg_turnover": 1714648533,
+   "avg_turnover": 1714897239,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -43813,7 +43971,7 @@
      "sma75": 163.5276,
      "ma_slope_pct": -0.9426,
      "deviation_pct": -1.6684,
-     "volume_ratio": 0.858,
+     "volume_ratio": 0.8608,
      "rsi": 47.5754,
      "prior_high": 156.9
     },
@@ -44597,7 +44755,7 @@
    "name": "Lam Research",
    "close": 184.87,
    "change_pct": 7.94,
-   "avg_turnover": 2526452183,
+   "avg_turnover": 2526801587,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -44609,7 +44767,7 @@
      "sma75": 253.3318,
      "ma_slope_pct": -3.0906,
      "deviation_pct": -6.9742,
-     "volume_ratio": 1.0911,
+     "volume_ratio": 1.0941,
      "rsi": 43.0008,
      "prior_high": 221.6064
     },
@@ -45076,7 +45234,7 @@
    "name": "Lennar",
    "close": 69.93,
    "change_pct": -2.14,
-   "avg_turnover": 339032951,
+   "avg_turnover": 339483650,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -45088,7 +45246,7 @@
      "sma75": 80.894,
      "ma_slope_pct": -4.0576,
      "deviation_pct": -12.748,
-     "volume_ratio": 2.3935,
+     "volume_ratio": 2.4257,
      "rsi": 30.708,
      "prior_high": 88.43
     },
@@ -45118,7 +45276,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": true,
-      "value": "2.39倍（20日平均比）",
+      "value": "2.43倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -45717,7 +45875,7 @@
    "name": "Live Nation Entertainment",
    "close": 192.51,
    "change_pct": -0.39,
-   "avg_turnover": 539890110,
+   "avg_turnover": 540503254,
    "liquid": true,
    "swing": {
     "candidate": true,
@@ -45729,7 +45887,7 @@
      "sma75": 177.0817,
      "ma_slope_pct": 1.6209,
      "deviation_pct": 3.5568,
-     "volume_ratio": 1.2239,
+     "volume_ratio": 1.2466,
      "rsi": 62.6432,
      "prior_high": 197.56
     },
@@ -45759,7 +45917,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.22倍（20日平均比）",
+      "value": "1.25倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -46527,7 +46685,7 @@
    "name": "Lumentum",
    "close": 630.44,
    "change_pct": 7.72,
-   "avg_turnover": 2342531551,
+   "avg_turnover": 2343042208,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -46539,7 +46697,7 @@
      "sma75": 775.2415,
      "ma_slope_pct": 0.4383,
      "deviation_pct": 12.0665,
-     "volume_ratio": 0.7242,
+     "volume_ratio": 0.728,
      "rsi": 53.7485,
      "prior_high": 635.16
     },
@@ -46569,7 +46727,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.72倍（20日平均比）",
+      "value": "0.73倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -47654,7 +47812,7 @@
    "name": "Marvell Technology",
    "close": 159.15,
    "change_pct": 6.7,
-   "avg_turnover": 4156406446,
+   "avg_turnover": 4157144106,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -47666,7 +47824,7 @@
      "sma75": 203.9442,
      "ma_slope_pct": 0.1708,
      "deviation_pct": 7.4963,
-     "volume_ratio": 0.8324,
+     "volume_ratio": 0.8356,
      "rsi": 50.7956,
      "prior_high": 165.76
     },
@@ -47696,7 +47854,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.83倍（20日平均比）",
+      "value": "0.84倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -48922,7 +49080,7 @@
    "name": "Meta Platforms",
    "close": 677.91,
    "change_pct": 3.07,
-   "avg_turnover": 9694502181,
+   "avg_turnover": 9695098742,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -48934,7 +49092,7 @@
      "sma75": 661.989,
      "ma_slope_pct": 1.3131,
      "deviation_pct": 7.2419,
-     "volume_ratio": 0.8651,
+     "volume_ratio": 0.8663,
      "rsi": 58.6271,
      "prior_high": 692.65
     },
@@ -49718,7 +49876,7 @@
    "name": "Micron Technology",
    "close": 801.79,
    "change_pct": 7.87,
-   "avg_turnover": 27966035339,
+   "avg_turnover": 27988926443,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -49730,7 +49888,7 @@
      "sma75": 873.3647,
      "ma_slope_pct": 0.8547,
      "deviation_pct": 12.2408,
-     "volume_ratio": 1.085,
+     "volume_ratio": 1.0994,
      "rsi": 55.716,
      "prior_high": 806.34
     },
@@ -49760,7 +49918,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.08倍（20日平均比）",
+      "value": "1.10倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -49880,7 +50038,7 @@
    "name": "Microsoft",
    "close": 422.29,
    "change_pct": 0.0,
-   "avg_turnover": 13003510229,
+   "avg_turnover": 13004587069,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -49892,7 +50050,7 @@
      "sma75": 503.9013,
      "ma_slope_pct": -4.3317,
      "deviation_pct": -11.6748,
-     "volume_ratio": 1.1246,
+     "volume_ratio": 1.1265,
      "rsi": 27.8252,
      "prior_high": 526.49
     },
@@ -49922,7 +50080,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.12倍（20日平均比）",
+      "value": "1.13倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -50190,7 +50348,7 @@
    "name": "Moderna",
    "close": 220.83,
    "change_pct": 1.01,
-   "avg_turnover": 2012320811,
+   "avg_turnover": 2012461038,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -50202,7 +50360,7 @@
      "sma75": 207.7275,
      "ma_slope_pct": -2.2693,
      "deviation_pct": -3.9154,
-     "volume_ratio": 0.7442,
+     "volume_ratio": 0.7457,
      "rsi": 45.0803,
      "prior_high": 271.39
     },
@@ -50232,7 +50390,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.74倍（20日平均比）",
+      "value": "0.75倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -51965,7 +52123,7 @@
    "name": "Netflix",
    "close": 59.6,
    "change_pct": 1.76,
-   "avg_turnover": 2390325110,
+   "avg_turnover": 2391119280,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -51977,7 +52135,7 @@
      "sma75": 66.8879,
      "ma_slope_pct": -1.5168,
      "deviation_pct": -0.7018,
-     "volume_ratio": 1.3226,
+     "volume_ratio": 1.3293,
      "rsi": 45.5242,
      "prior_high": 62.71
     },
@@ -52007,7 +52165,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.32倍（20日平均比）",
+      "value": "1.33倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -52613,7 +52771,7 @@
    "name": "NextEra Energy",
    "close": 80.09,
    "change_pct": 1.12,
-   "avg_turnover": 898319763,
+   "avg_turnover": 898477540,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -52625,7 +52783,7 @@
      "sma75": 81.4321,
      "ma_slope_pct": -1.4784,
      "deviation_pct": -4.779,
-     "volume_ratio": 1.0302,
+     "volume_ratio": 1.0338,
      "rsi": 36.0061,
      "prior_high": 88.58
     },
@@ -52775,7 +52933,7 @@
    "name": "Nike, Inc.",
    "close": 33.59,
    "change_pct": -0.62,
-   "avg_turnover": 825652821,
+   "avg_turnover": 825934474,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -52787,7 +52945,7 @@
      "sma75": 36.0833,
      "ma_slope_pct": -2.7357,
      "deviation_pct": -4.7665,
-     "volume_ratio": 0.9905,
+     "volume_ratio": 0.997,
      "rsi": 40.8228,
      "prior_high": 40.2202
     },
@@ -52817,7 +52975,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.99倍（20日平均比）",
+      "value": "1.00倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -54219,7 +54377,7 @@
    "name": "Nvidia",
    "close": 123.28,
    "change_pct": 3.41,
-   "avg_turnover": 46432583200,
+   "avg_turnover": 46454143639,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -54231,7 +54389,7 @@
      "sma75": 193.3024,
      "ma_slope_pct": -7.5474,
      "deviation_pct": -14.784,
-     "volume_ratio": 0.9283,
+     "volume_ratio": 0.9388,
      "rsi": 33.0178,
      "prior_high": 171.2263
     },
@@ -54261,7 +54419,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.93倍（20日平均比）",
+      "value": "0.94倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -54860,7 +55018,7 @@
    "name": "Occidental Petroleum",
    "close": 48.34,
    "change_pct": 1.02,
-   "avg_turnover": 476303931,
+   "avg_turnover": 476624425,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -54872,7 +55030,7 @@
      "sma75": 57.6696,
      "ma_slope_pct": -2.4113,
      "deviation_pct": -10.234,
-     "volume_ratio": 0.9191,
+     "volume_ratio": 0.9338,
      "rsi": 25.0715,
      "prior_high": 57.8109
     },
@@ -54902,7 +55060,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.92倍（20日平均比）",
+      "value": "0.93倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -55818,7 +55976,7 @@
    "name": "Oracle Corporation",
    "close": 112.42,
    "change_pct": 3.79,
-   "avg_turnover": 4004667046,
+   "avg_turnover": 4005684447,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -55830,7 +55988,7 @@
      "sma75": 127.8745,
      "ma_slope_pct": -2.8478,
      "deviation_pct": 3.653,
-     "volume_ratio": 1.5536,
+     "volume_ratio": 1.5585,
      "rsi": 53.1283,
      "prior_high": 120.9
     },
@@ -55860,7 +56018,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": true,
-      "value": "1.55倍（20日平均比）",
+      "value": "1.56倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -56466,7 +56624,7 @@
    "name": "Palantir Technologies",
    "close": 182.96,
    "change_pct": 2.81,
-   "avg_turnover": 3405135595,
+   "avg_turnover": 3405631417,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -56478,7 +56636,7 @@
      "sma75": 180.5179,
      "ma_slope_pct": 1.7214,
      "deviation_pct": 6.8834,
-     "volume_ratio": 0.8806,
+     "volume_ratio": 0.8833,
      "rsi": 55.5576,
      "prior_high": 192.22
     },
@@ -56628,7 +56786,7 @@
    "name": "Palo Alto Networks",
    "close": 455.27,
    "change_pct": 3.56,
-   "avg_turnover": 3955081821,
+   "avg_turnover": 3955357260,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -56640,7 +56798,7 @@
      "sma75": 376.2416,
      "ma_slope_pct": 6.1777,
      "deviation_pct": 16.143,
-     "volume_ratio": 0.7677,
+     "volume_ratio": 0.769,
      "rsi": 64.0361,
      "prior_high": 481.24
     },
@@ -57417,7 +57575,7 @@
    "name": "PepsiCo",
    "close": 136.1,
    "change_pct": -0.92,
-   "avg_turnover": 1252132592,
+   "avg_turnover": 1252316327,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -57429,7 +57587,7 @@
      "sma75": 134.3776,
      "ma_slope_pct": -0.6843,
      "deviation_pct": -2.3085,
-     "volume_ratio": 1.2285,
+     "volume_ratio": 1.2315,
      "rsi": 45.8891,
      "prior_high": 143.8773
     },
@@ -57579,7 +57737,7 @@
    "name": "Pfizer",
    "close": 25.5,
    "change_pct": -4.1,
-   "avg_turnover": 980302197,
+   "avg_turnover": 980734932,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -57591,7 +57749,7 @@
      "sma75": 28.3304,
      "ma_slope_pct": -1.6542,
      "deviation_pct": -9.5655,
-     "volume_ratio": 1.8325,
+     "volume_ratio": 1.8425,
      "rsi": 25.2218,
      "prior_high": 29.4
     },
@@ -57621,7 +57779,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": true,
-      "value": "1.83倍（20日平均比）",
+      "value": "1.84倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -60453,7 +60611,7 @@
    "name": "Qualcomm",
    "close": 157.21,
    "change_pct": 7.69,
-   "avg_turnover": 1914741454,
+   "avg_turnover": 1914864078,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -60465,7 +60623,7 @@
      "sma75": 172.4506,
      "ma_slope_pct": -1.8467,
      "deviation_pct": -3.4156,
-     "volume_ratio": 1.2457,
+     "volume_ratio": 1.2471,
      "rsi": 46.8133,
      "prior_high": 180.4579
     },
@@ -62065,7 +62223,7 @@
      "ma_slope_pct": -0.2714,
      "deviation_pct": -3.0433,
      "volume_ratio": 1.4297,
-     "rsi": 41.8563,
+     "rsi": 41.8564,
      "prior_high": 256.15
     },
     "checks": [
@@ -62207,7 +62365,7 @@
    "name": "ResMed",
    "close": 237.42,
    "change_pct": 0.02,
-   "avg_turnover": 251163384,
+   "avg_turnover": 251445914,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -62219,7 +62377,7 @@
      "sma75": 233.5174,
      "ma_slope_pct": 0.0194,
      "deviation_pct": -0.4702,
-     "volume_ratio": 0.9476,
+     "volume_ratio": 0.9697,
      "rsi": 49.4594,
      "prior_high": 247.49
     },
@@ -62249,7 +62407,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.95倍（20日平均比）",
+      "value": "0.97倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -62531,7 +62689,7 @@
    "name": "Robinhood Markets",
    "close": 64.6,
    "change_pct": 1.05,
-   "avg_turnover": 1357615946,
+   "avg_turnover": 1357990626,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -62543,7 +62701,7 @@
      "sma75": 93.4847,
      "ma_slope_pct": -4.331,
      "deviation_pct": -8.0924,
-     "volume_ratio": 1.0068,
+     "volume_ratio": 1.0127,
      "rsi": 37.0219,
      "prior_high": 75.87
     },
@@ -62693,7 +62851,7 @@
    "name": "Rocket Companies",
    "close": 15.52,
    "change_pct": 0.98,
-   "avg_turnover": 817833350,
+   "avg_turnover": 817842507,
    "liquid": true,
    "swing": {
     "candidate": true,
@@ -62705,7 +62863,7 @@
      "sma75": 13.1879,
      "ma_slope_pct": 0.6822,
      "deviation_pct": 6.008,
-     "volume_ratio": 0.9825,
+     "volume_ratio": 0.9827,
      "rsi": 59.2873,
      "prior_high": 16.03
     },
@@ -63975,7 +64133,7 @@
    "name": "Salesforce",
    "close": 156.77,
    "change_pct": -2.69,
-   "avg_turnover": 1756578496,
+   "avg_turnover": 1757062916,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -63987,7 +64145,7 @@
      "sma75": 220.993,
      "ma_slope_pct": -5.5441,
      "deviation_pct": -16.4245,
-     "volume_ratio": 1.553,
+     "volume_ratio": 1.5594,
      "rsi": 21.0909,
      "prior_high": 211.0
     },
@@ -64017,7 +64175,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": true,
-      "value": "1.55倍（20日平均比）",
+      "value": "1.56倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -64137,7 +64295,7 @@
    "name": "Sandisk",
    "close": 92.01,
    "change_pct": 11.87,
-   "avg_turnover": 10384124890,
+   "avg_turnover": 10390282660,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -64149,7 +64307,7 @@
      "sma75": 154.2448,
      "ma_slope_pct": -4.9661,
      "deviation_pct": -1.2254,
-     "volume_ratio": 0.9003,
+     "volume_ratio": 0.9117,
      "rsi": 44.583,
      "prior_high": 106.476
     },
@@ -64179,7 +64337,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "0.90倍（20日平均比）",
+      "value": "0.91倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -64616,7 +64774,7 @@
    "name": "Seagate Technology",
    "close": 567.56,
    "change_pct": 11.14,
-   "avg_turnover": 2100523946,
+   "avg_turnover": 2100864482,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -64628,7 +64786,7 @@
      "sma75": 679.5249,
      "ma_slope_pct": 0.9656,
      "deviation_pct": 7.9318,
-     "volume_ratio": 1.0552,
+     "volume_ratio": 1.0583,
      "rsi": 52.8862,
      "prior_high": 614.0
     },
@@ -64940,7 +65098,7 @@
    "name": "ServiceNow",
    "close": 75.91,
    "change_pct": -1.76,
-   "avg_turnover": 1613548824,
+   "avg_turnover": 1613908638,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -64952,7 +65110,7 @@
      "sma75": 119.2223,
      "ma_slope_pct": -5.4917,
      "deviation_pct": -14.4097,
-     "volume_ratio": 1.1676,
+     "volume_ratio": 1.1725,
      "rsi": 25.8133,
      "prior_high": 99.0
     },
@@ -65581,7 +65739,7 @@
    "name": "Skydance",
    "close": 7.64,
    "change_pct": -1.55,
-   "avg_turnover": 118911043,
+   "avg_turnover": 118921548,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -65593,7 +65751,7 @@
      "sma75": 8.3908,
      "ma_slope_pct": -2.3751,
      "deviation_pct": 11.7024,
-     "volume_ratio": 1.7824,
+     "volume_ratio": 1.784,
      "rsi": 60.3045,
      "prior_high": 8.11
     },
@@ -67842,7 +68000,7 @@
    "name": "Supermicro",
    "close": 23.04,
    "change_pct": 9.25,
-   "avg_turnover": 820577966,
+   "avg_turnover": 820703419,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -67854,7 +68012,7 @@
      "sma75": 32.7427,
      "ma_slope_pct": -5.1332,
      "deviation_pct": -4.249,
-     "volume_ratio": 0.9181,
+     "volume_ratio": 0.9211,
      "rsi": 43.435,
      "prior_high": 26.74
     },
@@ -69920,7 +70078,7 @@
    "name": "Tesla, Inc.",
    "close": 363.56,
    "change_pct": -0.72,
-   "avg_turnover": 13673974417,
+   "avg_turnover": 13675365034,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -69932,7 +70090,7 @@
      "sma75": 376.1328,
      "ma_slope_pct": -0.5779,
      "deviation_pct": -4.9464,
-     "volume_ratio": 0.7601,
+     "volume_ratio": 0.7623,
      "rsi": 44.4981,
      "prior_high": 430.5
     },
@@ -72618,7 +72776,7 @@
    "name": "Uber",
    "close": 58.3,
    "change_pct": 1.2,
-   "avg_turnover": 1402130475,
+   "avg_turnover": 1402551693,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -72630,7 +72788,7 @@
      "sma75": 68.194,
      "ma_slope_pct": -3.0742,
      "deviation_pct": -10.0625,
-     "volume_ratio": 1.8885,
+     "volume_ratio": 1.8952,
      "rsi": 26.7023,
      "prior_high": 70.115
     },
@@ -72660,7 +72818,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": true,
-      "value": "1.89倍（20日平均比）",
+      "value": "1.90倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -73738,7 +73896,7 @@
    "name": "UnitedHealth Group",
    "close": 338.88,
    "change_pct": 0.33,
-   "avg_turnover": 2863253089,
+   "avg_turnover": 2863598747,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -73750,7 +73908,7 @@
      "sma75": 378.0771,
      "ma_slope_pct": -3.0869,
      "deviation_pct": -5.3136,
-     "volume_ratio": 0.8522,
+     "volume_ratio": 0.8547,
      "rsi": 35.6112,
      "prior_high": 397.4276
     },
@@ -75330,7 +75488,7 @@
    "name": "Vertiv",
    "close": 181.13,
    "change_pct": 7.67,
-   "avg_turnover": 1105945874,
+   "avg_turnover": 1106037345,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -75342,7 +75500,7 @@
      "sma75": 218.24,
      "ma_slope_pct": -2.0376,
      "deviation_pct": -2.5357,
-     "volume_ratio": 1.1324,
+     "volume_ratio": 1.134,
      "rsi": 46.9016,
      "prior_high": 211.975
     },
@@ -75964,7 +76122,7 @@
    "name": "Vistra Corp.",
    "close": 130.27,
    "change_pct": 0.66,
-   "avg_turnover": 589530475,
+   "avg_turnover": 589767566,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -75976,7 +76134,7 @@
      "sma75": 138.5463,
      "ma_slope_pct": 0.6677,
      "deviation_pct": 1.5111,
-     "volume_ratio": 1.1332,
+     "volume_ratio": 1.1411,
      "rsi": 49.788,
      "prior_high": 138.295
     },
@@ -76006,7 +76164,7 @@
       "key": "volume_surge",
       "label": "出来高急増",
       "passed": false,
-      "value": "1.13倍（20日平均比）",
+      "value": "1.14倍（20日平均比）",
       "threshold": "≥ 1.5倍"
      },
      {
@@ -76922,7 +77080,7 @@
    "name": "Walmart",
    "close": 119.43,
    "change_pct": -0.77,
-   "avg_turnover": 3058019802,
+   "avg_turnover": 3058087280,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -76934,7 +77092,7 @@
      "sma75": 117.6157,
      "ma_slope_pct": -0.6724,
      "deviation_pct": -5.6665,
-     "volume_ratio": 0.9406,
+     "volume_ratio": 0.941,
      "rsi": 34.12,
      "prior_high": 132.925
     },
@@ -78211,7 +78369,7 @@
    "name": "Western Digital",
    "close": 347.8,
    "change_pct": 11.06,
-   "avg_turnover": 2038357743,
+   "avg_turnover": 2038802927,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -78223,7 +78381,7 @@
      "sma75": 367.681,
      "ma_slope_pct": 1.9293,
      "deviation_pct": 14.7005,
-     "volume_ratio": 1.2166,
+     "volume_ratio": 1.2205,
      "rsi": 58.0669,
      "prior_high": 344.617
     },
