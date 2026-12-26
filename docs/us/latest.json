@@ -3,7 +3,7 @@
  "market_name": "米国株（S&P500）",
  "currency": "USD",
  "as_of": "2026-12-24",
- "generated_at": "2026-12-25T02:40:17+00:00",
+ "generated_at": "2026-12-26T02:27:35+00:00",
  "providers": {
   "price": "yfinance",
   "fundamentals": "yfinance"
@@ -4469,7 +4469,7 @@
      "ma_slope_pct": 0.4663,
      "deviation_pct": -0.0218,
      "volume_ratio": 0.2859,
-     "rsi": 53.109,
+     "rsi": 53.1089,
      "prior_high": 160.49
     },
     "checks": [
@@ -38154,7 +38154,7 @@
    "name": "Hubbell Incorporated",
    "close": 444.82,
    "change_pct": 0.4,
-   "avg_turnover": 204368900,
+   "avg_turnover": 204369012,
    "liquid": true,
    "swing": {
     "candidate": false,
@@ -38166,7 +38166,7 @@
      "sma75": 444.5451,
      "ma_slope_pct": 0.4883,
      "deviation_pct": 2.8918,
-     "volume_ratio": 0.2178,
+     "volume_ratio": 0.2179,
      "rsi": 54.771,
      "prior_high": 456.79
     },
@@ -76768,7 +76768,7 @@
      "ma_slope_pct": -0.74,
      "deviation_pct": -0.1349,
      "volume_ratio": 0.2389,
-     "rsi": 53.9897,
+     "rsi": 53.9896,
      "prior_high": 78.5824
     },
     "checks": [
