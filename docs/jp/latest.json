@@ -3,7 +3,7 @@
  "market_name": "日本株（日経225）",
  "currency": "JPY",
  "as_of": "2026-12-30",
- "generated_at": "2026-12-31T15:18:18+00:00",
+ "generated_at": "2027-01-01T15:50:53+00:00",
  "providers": {
   "price": "yfinance",
   "fundamentals": "yfinance"
@@ -21216,7 +21216,7 @@
      "ma_slope_pct": 3.2098,
      "deviation_pct": 8.5975,
      "volume_ratio": 0.6251,
-     "rsi": 65.9629,
+     "rsi": 65.9628,
      "prior_high": 3244.0
     },
     "checks": [
